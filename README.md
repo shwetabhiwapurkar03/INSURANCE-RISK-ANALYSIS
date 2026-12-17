@@ -1,6 +1,6 @@
 # INSURANCE-RISK-ANALYSIS
 A financial risk management project focused on analysing insurance risks, evaluating risk exposure, understanding financial implications, and exploring risk assessment and mitigation strategies to support informed decision-making and financial stability in the insurance sector.
-<img src="" alt="Image Description" width="600">
+<img src="https://github.com/shwetabhiwapurkar03/INSURANCE-RISK-ANALYSIS/blob/04b977505edd5fa9d03a82cb691f67a5b988be62/DashBoard%20SS.png" alt="Image Description" width="600">
 
 <div align="center">
 
